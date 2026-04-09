@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="card">
+        <header class="card-header">
+          <h1>Task Manager</h1>
+          <p>Simple full stack assignment solution.</p>
+        </header>
+
+        <form id="task-form" class="task-form" novalidate>
+          <label for="title">New Task</label>
+          <div class="input-row">
+            <input
+              id="title"
+              name="title"
+              type="text"
+              maxlength="120"
+              placeholder="Enter task title"
+              required
+            />
+            <button id="create-btn" type="submit">Add</button>
+          </div>
+          <p id="form-error" class="error hidden" aria-live="polite"></p>
+        </form>
+
+        <div class="filters">
+          <button data-filter="all" class="filter-btn active" type="button">All</button>
+          <button data-filter="active" class="filter-btn" type="button">Active</button>
+          <button data-filter="completed" class="filter-btn" type="button">Completed</button>
+        </div>
+
+        <div id="status" class="status" aria-live="polite"></div>
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
